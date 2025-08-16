@@ -1,0 +1,31 @@
+
+
+.product-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  padding: 40px 20px;
+  font-family: Arial, sans-serif;
+  color: #ffffff;
+}
+
+.product-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.product-title {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.product-subtitle {
+  font-size: 1.2rem;
+  color: #cccccc;
+}
+
+.product-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
